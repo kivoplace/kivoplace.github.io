@@ -1,1 +1,1 @@
-# vendoraplace.github.io
+# dealox.github.io
